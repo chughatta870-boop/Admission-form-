@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14532d">
+<title>Admission Form - GHS 124/NB</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Admission Form</h1>
+  <p>GHS Chak No. 124 NB, Sillanwali</p>
+</header>
+<nav>
+  <button id="tabForm" class="on">Form</button>
+  <button id="tabList">Saved (<span id="count">0</span>)</button>
+</nav>
+<main>
+  <section id="formView">
+    <form id="form" autocomplete="off">
+      <label>Name<input name="name" required></label>
+      <label>Father Name<input name="father"></label>
+      <label>Cast<input name="cast"></label>
+      <label>Address<input name="address"></label>
+      <label>Guardian Name (if any)<input name="guardian"></label>
+      <label>DOB (in digits)<input name="dob" type="date"></label>
+      <label>DOB (in words)<input name="dobw"></label>
+      <label>Admission Date<input name="adate" type="date"></label>
+      <label>Enrollment Number<input name="enroll" inputmode="numeric"></label>
+      <label>B-Form No.<input name="bform" inputmode="numeric" maxlength="15" placeholder="00000-0000000-0"></label>
+      <label>CNIC No.<input name="cnic" inputmode="numeric" maxlength="15" placeholder="00000-0000000-0"></label>
+      <label>Phone No.<input name="phone" type="tel"></label>
+      <label>Father Profession<input name="prof"></label>
+      <label>Monthly Income<input name="income" inputmode="numeric"></label>
+      <label>Admission<select name="type"><option value="new">New Admission</option><option value="re">Re-Admission</option></select></label>
+      <label>Class<input name="cls"></label>
+      <div class="actions">
+        <button type="submit" class="primary">Save</button>
+        <button type="button" data-act="share">Share</button>
+        <button type="button" data-act="download">Download</button>
+        <button type="button" data-act="print">Print / PDF</button>
+        <button type="button" data-act="new">New form</button>
+      </div>
+    </form>
+    <canvas id="paper" width="1240" height="1754" aria-label="Form preview"></canvas>
+  </section>
+  <section id="listView" hidden>
+    <input id="search" type="search" placeholder="Name, father name ya number se talash karen">
+    <ul id="list"></ul>
+    <div class="actions">
+      <button id="backup">Backup</button>
+      <label class="btn">Restore<input id="restore" type="file" accept=".json" hidden></label>
+    </div>
+  </section>
+</main>
+<footer>M Ijaz · GHS 124/NB</footer>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>

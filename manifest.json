@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Admission Form - GHS 124/NB",
+  "short_name": "Admission",
+  "description": "GHS Chak No. 124 NB admission form: save, edit, share, delete and download.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#eef2ee",
+  "theme_color": "#14532d",
+  "lang": "en",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Saved forms", "url": "./?action=saved" }
+  ]
+}
